@@ -1,0 +1,132 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #121212;
+  color: #f0f0f0;
+  line-height: 1.6;
+  padding-top: 60px; /* To prevent content hiding behind navbar */
+}
+
+
+
+/* Header */
+header {
+  text-align: center;
+  padding: 80px 20px 50px;
+  background-color: #1e1e1e;
+}
+
+header h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2em;
+  color: #ccc;
+}
+
+/* Sections */
+section {
+  margin: 40px auto;
+  padding: 30px;
+  background: #1c1c1c;
+  border-radius: 10px;
+  max-width: 900px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+section h2 {
+  margin-bottom: 15px;
+  color: #ff5252;
+}
+
+/* Skills */
+.skills ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* Projects */
+.project {
+  margin-bottom: 20px;
+}
+
+.project h3 {
+  margin-bottom: 5px;
+  color: #ddd;
+}
+
+.project p {
+  color: #aaa;
+}
+
+/* Testimonials */
+#testimonials p {
+  margin-bottom: 10px;
+  font-style: italic;
+  color: #bbb;
+}
+
+/* Contact */
+#contact a {
+  color: #61dafb;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1f1f1f;
+  color: #888;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2.2em;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  section {
+    padding: 20px;
+    margin: 20px 15px;
+  }
+}
+/* Resume Button */
+.resume-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background-color: #ff5252;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.resume-btn:hover {
+  background-color: #ff2e2e;
+}
